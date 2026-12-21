@@ -2,39 +2,58 @@
 
 [English](README.md) · **Türkçe** &nbsp; / &nbsp; [Sürümler](https://github.com/kaanduzbastilar/ventra-releases/releases) · [Hata bildir veya özellik öner](https://github.com/kaanduzbastilar/ventra-releases/issues/new/choose)
 
-LCD'li fan ekranları için canlı temalar, GIF'ler ve sıcaklık göstergeleri. Windows için tek dosya, kurulum yok.
+LCD'li fan ekranları için hızlı ve hafif Windows uygulaması: canlı sensör temaları, GIF ve videolar, birden çok fanda senkron animasyonlar ve tema editörü. Tek dosya, kurulum yok, tepside yaklaşık 80 MB bellek.
 
 **[Son sürümü indir](https://github.com/kaanduzbastilar/ventra-releases/releases/latest)**
 
 <img src="assets/themes.png" width="780" alt="Örnek değerlerle çizilmiş hazır temalar" />
 
+## Özellikler
+
+- **Canlı temalar:** CPU ve GPU sıcaklığı, yükü, gücü ve frekansı, bellek, fan hızı ve saat fan ekranında, saniyede 60 kareye kadar. 3D ve parçacık efektli 40'tan fazla hazır tema.
+- **GIF ve video:** kendi dosyanı ekrana koy ya da Giphy'de ara. Birden çok fanda tek GIF ekranlara bölünüp senkron oynar; ya da her fana ayrı GIF koyup aynı anda veya sırayla oynat.
+- **Tema editörü:** yazı, değer, halka, çubuk, grafik, resim ve efektler. Yazılar kayabilir, neon gibi yanabilir, bozulabilir, daktilo gibi yazılabilir ya da ekranın çevresinde dönebilir. Temalar dışa aktarılıp paylaşılabilir.
+- **Ekran hafızası:** ekranın açılışta ve Ventra kapalıyken kendi oynattığı klibi seç.
+- **Ekran başına ayar:** her ekranın parlaklığı, döndürmesi ve teması ayrı; istediğin ekranı tek başına kapat.
+- **Uyku modu:** Windows kilitlenince ya da boşta kalınca ekranlar kapanır.
+- **Güncelleme:** Ventra bu sayfaya bakar ve kendini güncelleyebilir; her indirme kurulmadan önce SHA-256 ile doğrulanır.
+- **Türkçe ve İngilizce:** Windows diline uyar; Ayarlar → Görünüm'den değiştirilebilir.
+
 ## Windows x64'e kurulum
 
-1. Sürümler sayfasından adı `windows_x64.zip` ile biten dosyayı indirip aç.
-2. Jungle Leopard programını kapat, `Ventra.exe` dosyasını çalıştır. Ekranı aynı anda tek program kullanabilir.
-3. CPU sıcaklığı ve anakart fan hızları için **Yönetici olarak aç** düğmesine bas.
+1. [Sürümler](https://github.com/kaanduzbastilar/ventra-releases/releases/latest) sayfasından adı `windows_x64.zip` ile biten dosyayı indirip aç.
+2. Jungle Leopard programını kapat, `Ventra.exe`'yi çalıştır. Ekranı aynı anda tek program kullanabilir; Ventra orijinal programı senin yerine kapatabilir.
+3. CPU sıcaklığı ve anakart fan hızları için panelde bir kez **Yönetici izni ver**'e bas. Ventra bundan sonra UAC sormadan hep yönetici olarak açılır.
 
-Uygulama imzasız olduğu için Windows SmartScreen uyarı gösterebilir.
+Uygulama imzasız olduğu için Windows SmartScreen uyarı gösterebilir (Ek bilgi → Yine de çalıştır).
 
-## Desteklenen ekranlar
+## Desteklenen cihazlar
 
-Tek cihazla denendi: Jungle Leopard 1.5 inç 360×360 LCD fan ekranı (USB `33C3:7792`, firmware 4.6). Diğer modeller çalışabilir ama denenmedi.
+| Cihaz | USB | Durum |
+|---|---|---|
+| Jungle Leopard Interstellar V4 LCD fan (1,5", 360×360) | `33C3:7792` | **Tam destek**, her gün kullanılıyor (firmware 4.6) |
+| Jungle Leopard fan / ARGB denetleyici | `1A86:8040`–`8044` (ayrıca `A012`, `AA12`) | Fan eğrisi ve kanal kanal hız. RGB efektleri ve RPM okuma henüz yok |
+| Jungle Leopard 5,5", 6,67", 9,16" ve 11,88" kasa ekranları | `33C3:7788`, `33C3:7814` | Fan LCD'siyle aynı protokol, gerçek cihazda **denenmedi** |
+| HID ekranlar, sıvı soğutucu, klavye | | Tanınır, sürücüsü henüz yok |
 
-## Kullanım
+Denenmemiş bir cihazın mı var? Cihazlar → **Tanı kaydı** dosyasıyla [bildirim aç](https://github.com/kaanduzbastilar/ventra-releases/issues/new/choose), desteği birlikte doğrulayalım.
 
-- **Panel**: CPU, GPU ve bellek, ekranın canlı önizlemesi ve tema galerisi.
-- **GIF / video koy** kendi dosyanı ekrana koyar. **Giphy** araması için [developers.giphy.com](https://developers.giphy.com/dashboard/) adresinden alacağın ücretsiz anahtar gerekir.
-- **Tema Editörü**: yazı, değer, gösterge, resim ve efektlerle tema hazırla. Yazılar kayabilir, neon gibi yanabilir, bozulabilir, daktilo gibi yazılabilir veya ekranın çevresinde dönebilir.
-- **Ayarlar**: vurgu rengi, uyku modu ve ekranın açılışta ve beklemede kendi oynattığı animasyonlar. Yeni animasyon fabrika çıkışının yerine geçer, Ventra eskisini geri yükleyemez.
+Anakart fanları (CPU_FAN, SYS_FAN) panelde görünür; hızlarını BIOS (Smart Fan) ya da anakartın kendi programı ayarlar.
 
-Ventra anakart fanlarının hızını gösterir ama değiştirmez. Hız ayarı BIOS'tan yapılır.
+## Firmware
+
+Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınca haber verir. Firmware'i kendisi yazmaz: **Orijinal programla güncelle** ekranı bırakır, güncelleme için Jungle Leopard programını açar, onu kapatınca ekranı geri alır.
 
 ## Gizlilik
 
-Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra açılışta bu sayfadan yeni sürüme, üreticinin herkese açık listesinden firmware sürümüne bakar. İkisi de **Ayarlar**'dan kapatılabilir. Giphy'ye yalnızca kullandığında arama kelimen ve anahtarın gider.
+Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra yeni sürüm için bu sayfaya, firmware için üreticinin herkese açık listesine bakar; senin ya da bilgisayarınla ilgili hiçbir bilgi gönderilmez, ikisi de Ayarlar'dan kapatılabilir. Giphy'ye yalnızca kullandığında arama kelimen ve kendi anahtarın gider.
 
 ## İndirdiğin dosyayı doğrula
 
-Dosyanın SHA-256 değerini sürümdeki `SHA256SUMS.txt` satırıyla karşılaştır. `Get-FileHash .\dosya.zip -Algorithm SHA256` komutunda örnek adın yerine indirdiğin dosyayı yaz.
+Zip'in SHA-256 değerini sürümdeki `SHA256SUMS.txt` satırıyla karşılaştır:
+
+```powershell
+Get-FileHash .\Ventra_X.Y.Z_windows_x64.zip -Algorithm SHA256
+```
 
 Bağımsız bir yazılımdır, Jungle Leopard veya GIPHY ile bağlantısı yoktur. Bu depo indirme ve destek içindir.
