@@ -1,0 +1,24 @@
+name: Publish release
+# Push a branch named upload/vX.Y.Z that holds package/ (zip, SHA256SUMS.txt, notes.md).
+# The files become a release and the temporary branch is removed.
+on:
+  push:
+    branches: ['upload/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify checksums
+        working-directory: package
+        run: tr -d '\r' < SHA256SUMS.txt | sha256sum -c -
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          tag="${BRANCH#upload/}"
+          gh release create "$tag" package/*.zip package/SHA256SUMS.txt --target main --title "Ventra ${tag#v} · Windows" --notes-file package/notes.md
+          git push origin --delete "$BRANCH"
