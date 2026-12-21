@@ -23,7 +23,8 @@ A fast, lightweight Windows app for LCD fan screens: live sensor themes, GIFs an
 
 1. Download the file ending in `windows_x64.zip` from [Releases](https://github.com/kaanduzbastilar/ventra-releases/releases/latest) and extract it.
 2. Close the Jungle Leopard app, then run `Ventra.exe`. Only one program can use the screen at a time; Ventra can close the original app for you.
-3. For CPU temperature and motherboard fan speeds, click **Grant admin rights** on the dashboard once. After that Ventra always starts with admin rights, without a UAC prompt.
+3. On first start Ventra offers to **install** itself: it goes to Program Files, gets Start menu and desktop shortcuts, and can be removed from Windows' *Installed apps*. You can also keep using it without installing, or install later from Settings → Startup.
+4. For CPU temperature and motherboard fan speeds, click **Grant admin rights** on the dashboard once. After that Ventra always starts with admin rights, without a UAC prompt.
 
 The app is unsigned, so Windows SmartScreen may show a warning (More info → Run anyway).
 
@@ -42,7 +43,7 @@ Motherboard fans (CPU_FAN, SYS_FAN) are shown on the dashboard but controlled by
 
 ## Firmware
 
-Ventra shows the screen's firmware version and tells you when the manufacturer publishes a newer one. It never writes firmware itself: **Update with the original app** releases the screen, opens the Jungle Leopard app for the update, and takes the screen back when you close it.
+Ventra shows the screen's firmware version and tells you when the manufacturer publishes a newer one. **Update with Ventra** downloads the official file from the manufacturer's server and writes it, but only files whose update command is known from a real capture of the original app (currently 4.6). Ventra never writes modified firmware. For any other file, **Update with the original app** releases the screen, opens the Jungle Leopard app for the update, and takes the screen back when you close it.
 
 ## Privacy
 

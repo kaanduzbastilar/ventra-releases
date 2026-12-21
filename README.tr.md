@@ -23,7 +23,8 @@ LCD'li fan ekranları için hızlı ve hafif Windows uygulaması: canlı sensör
 
 1. [Sürümler](https://github.com/kaanduzbastilar/ventra-releases/releases/latest) sayfasından adı `windows_x64.zip` ile biten dosyayı indirip aç.
 2. Jungle Leopard programını kapat, `Ventra.exe`'yi çalıştır. Ekranı aynı anda tek program kullanabilir; Ventra orijinal programı senin yerine kapatabilir.
-3. CPU sıcaklığı ve anakart fan hızları için panelde bir kez **Yönetici izni ver**'e bas. Ventra bundan sonra UAC sormadan hep yönetici olarak açılır.
+3. İlk açılışta Ventra **kurulmayı** önerir: Program Files'a kopyalanır, Başlat menüsüne ve masaüstüne kısayol eklenir, Windows'un *Yüklü uygulamalar* listesinden kaldırılabilir. İstersen kurmadan kullanabilir ya da sonra Ayarlar → Başlangıç'tan kurabilirsin.
+4. CPU sıcaklığı ve anakart fan hızları için panelde bir kez **Yönetici izni ver**'e bas. Ventra bundan sonra UAC sormadan hep yönetici olarak açılır.
 
 Uygulama imzasız olduğu için Windows SmartScreen uyarı gösterebilir (Ek bilgi → Yine de çalıştır).
 
@@ -42,7 +43,7 @@ Anakart fanları (CPU_FAN, SYS_FAN) panelde görünür; hızlarını BIOS (Smart
 
 ## Firmware
 
-Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınca haber verir. Firmware'i kendisi yazmaz: **Orijinal programla güncelle** ekranı bırakır, güncelleme için Jungle Leopard programını açar, onu kapatınca ekranı geri alır.
+Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınca haber verir. **Ventra ile güncelle** resmi dosyayı üreticinin sunucusundan indirip yazar; ama yalnızca yükleme komutu orijinal programın gerçek kaydından bilinen dosyaları (şu an 4.6). Değiştirilmiş firmware asla yazılmaz. Diğer dosyalarda **Orijinal programla güncelle** ekranı bırakır, güncelleme için Jungle Leopard programını açar, onu kapatınca ekranı geri alır.
 
 ## Gizlilik
 
