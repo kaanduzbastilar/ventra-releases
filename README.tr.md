@@ -47,7 +47,7 @@ Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınc
 
 ## Gizlilik
 
-Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra yeni sürüm için bu sayfaya, firmware için üreticinin herkese açık listesine bakar; senin ya da bilgisayarınla ilgili hiçbir bilgi gönderilmez, ikisi de Ayarlar'dan kapatılabilir. Giphy'ye yalnızca kullandığında arama kelimen ve kendi anahtarın gider.
+Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra yeni sürüm için bu sayfaya, firmware için üreticinin herkese açık listesine bakar; senin ya da bilgisayarınla ilgili hiçbir bilgi gönderilmez, ikisi de Ayarlar'dan kapatılabilir. Giphy araması anahtar gerektirmeden çalışır; Giphy'ye yalnızca kullandığında arama kelimen gider.
 
 ## İndirdiğin dosyayı doğrula
 

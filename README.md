@@ -47,7 +47,7 @@ Ventra shows the screen's firmware version and tells you when the manufacturer p
 
 ## Privacy
 
-Settings and themes stay in `%APPDATA%\Ventra`. Ventra checks this page for new versions and the manufacturer's public firmware list; nothing about you or your PC is sent, and both checks can be turned off in Settings. Giphy receives only your search term and your own key, when you use it.
+Settings and themes stay in `%APPDATA%\Ventra`. Ventra checks this page for new versions and the manufacturer's public firmware list; nothing about you or your PC is sent, and both checks can be turned off in Settings. Giphy search works out of the box; Giphy receives only your search term, when you use it.
 
 ## Verify your download
 
