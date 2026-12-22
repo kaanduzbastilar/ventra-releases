@@ -13,6 +13,7 @@ LCD'li fan ekranları için hızlı ve hafif Windows uygulaması: canlı sensör
 - **Canlı temalar:** CPU ve GPU sıcaklığı, yükü, gücü ve frekansı, bellek, fan hızı ve saat fan ekranında, saniyede 60 kareye kadar. 3D ve parçacık efektli 40'tan fazla hazır tema.
 - **GIF ve video:** kendi dosyanı ekrana koy ya da Giphy'de ara. Birden çok fanda tek GIF ekranlara bölünüp senkron oynar; ya da her fana ayrı GIF koyup aynı anda veya sırayla oynat.
 - **Müzik:** bilgisayarın sesine göre oynayan çubuk, halka veya dalga; çalan şarkının adı, sanatçısı ve kapağı. Ses kaydedilmez, hiçbir şey gönderilmez.
+- **Ekran yansıtma:** bilgisayar ekranını fan ekranında göster; yakınlaştır, kırp ya da fareyi izlet.
 - **Tema editörü:** yazı, değer, halka, çubuk, grafik, resim ve efektler. Yazılar kayabilir, neon gibi yanabilir, bozulabilir, daktilo gibi yazılabilir ya da ekranın çevresinde dönebilir. Temalar dışa aktarılıp paylaşılabilir.
 - **Ekran hafızası:** ekranın açılışta ve Ventra kapalıyken kendi oynattığı klibi seç.
 - **Ekran başına ayar:** her ekranın parlaklığı, döndürmesi ve teması ayrı; istediğin ekranı tek başına kapat.
