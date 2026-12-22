@@ -43,7 +43,7 @@ Motherboard fans (CPU_FAN, SYS_FAN) are shown on the dashboard but controlled by
 
 ## Firmware
 
-Ventra shows the screen's firmware version and tells you when the manufacturer publishes a newer one. **Update with Ventra** downloads the official file from the manufacturer's server and writes it, but only files whose update command is known from a real capture of the original app (currently 4.6). Ventra never writes modified firmware. For any other file, **Update with the original app** releases the screen, opens the Jungle Leopard app for the update, and takes the screen back when you close it.
+Ventra shows the screen's firmware version and tells you when the manufacturer publishes a newer one. **Update** downloads the official file from the manufacturer's server, checks that it is complete, undamaged and made for your exact screen model, and writes it. The original app isn't needed for TXW818 screens like the one above. Ventra never writes modified firmware. For other screen families, **Update with the original app** releases the screen, opens the Jungle Leopard app, and takes the screen back when you close it.
 
 ## Privacy
 

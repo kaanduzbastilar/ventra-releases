@@ -43,7 +43,7 @@ Anakart fanları (CPU_FAN, SYS_FAN) panelde görünür; hızlarını BIOS (Smart
 
 ## Firmware
 
-Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınca haber verir. **Ventra ile güncelle** resmi dosyayı üreticinin sunucusundan indirip yazar; ama yalnızca yükleme komutu orijinal programın gerçek kaydından bilinen dosyaları (şu an 4.6). Değiştirilmiş firmware asla yazılmaz. Diğer dosyalarda **Orijinal programla güncelle** ekranı bırakır, güncelleme için Jungle Leopard programını açar, onu kapatınca ekranı geri alır.
+Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınca haber verir. **Güncelle** resmi dosyayı üreticinin sunucusundan indirir; eksiksiz, sağlam ve tam senin ekran modelin için olduğunu denetleyip yazar. Yukarıdaki gibi TXW818 ekranlarda orijinal program gerekmez. Değiştirilmiş firmware asla yazılmaz. Diğer ekran ailelerinde **Orijinal programla güncelle** ekranı bırakır, Jungle Leopard programını açar, onu kapatınca ekranı geri alır.
 
 ## Gizlilik
 
