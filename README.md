@@ -12,6 +12,7 @@ A fast, lightweight Windows app for LCD fan screens: live sensor themes, GIFs an
 
 - **Live themes:** CPU and GPU temperature, load, power and clock, memory, fan speed and time on the fan screen, up to 60 fps. 40+ built-in themes, including 3D and particle effects.
 - **GIFs and videos:** put your own file on the screen, or search Giphy. With several fans, one GIF is split across the screens and plays in sync; or give every fan its own GIF and let them play together or take turns.
+- **Music:** bars, ring or wave that follow the sound of your PC, plus the current song title, artist and cover art. Nothing is recorded or sent.
 - **Theme editor:** text, values, rings, bars, charts, images and effects. Text can scroll, glow, glitch, type itself or circle the screen. Themes can be exported and shared.
 - **Screen memory:** set the clip the screen plays by itself at startup and while Ventra is closed.
 - **Per-screen settings:** brightness, rotation and theme for each screen; turn any screen off on its own.
