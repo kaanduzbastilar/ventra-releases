@@ -12,7 +12,7 @@ LCD'li fan ekranları için hızlı ve hafif Windows uygulaması: canlı sensör
 
 - **Canlı temalar:** CPU ve GPU sıcaklığı, yükü, gücü ve frekansı, bellek, fan hızı ve saat fan ekranında, saniyede 60 kareye kadar. 3D ve parçacık efektli 40'tan fazla hazır tema.
 - **GIF ve video:** kendi dosyanı ekrana koy ya da Giphy'de ara. Birden çok fanda tek GIF ekranlara bölünüp senkron oynar; ya da her fana ayrı GIF koyup aynı anda veya sırayla oynat.
-- **Müzik:** bilgisayarın sesine göre oynayan çubuk, halka veya dalga; çalan şarkının adı, sanatçısı ve kapağı. Ses kaydedilmez, hiçbir şey gönderilmez.
+- **Müzik:** bilgisayarın sesine göre oynayan çubuk, halka veya dalga; çalan şarkının adı, sanatçısı, kapağı ve müzikle akan sözleri. Ses kaydedilmez.
 - **Ekran yansıtma:** bilgisayar ekranını fan ekranında göster; yakınlaştır, kırp ya da fareyi izlet.
 - **Tema editörü:** yazı, değer, halka, çubuk, grafik, resim ve efektler. Yazılar kayabilir, neon gibi yanabilir, bozulabilir, daktilo gibi yazılabilir ya da ekranın çevresinde dönebilir. Temalar dışa aktarılıp paylaşılabilir.
 - **Ekran hafızası:** ekranın açılışta ve Ventra kapalıyken kendi oynattığı klibi seç.
@@ -49,7 +49,7 @@ Ventra ekranın firmware sürümünü gösterir, üretici yenisini yayınlayınc
 
 ## Gizlilik
 
-Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra yeni sürüm için bu sayfaya, firmware için üreticinin herkese açık listesine bakar; senin ya da bilgisayarınla ilgili hiçbir bilgi gönderilmez, ikisi de Ayarlar'dan kapatılabilir. Giphy araması anahtar gerektirmeden çalışır; Giphy'ye yalnızca kullandığında arama kelimen gider.
+Ayarlar ve temalar `%APPDATA%\Ventra` klasöründe kalır. Ventra yeni sürüm için bu sayfaya, firmware için üreticinin herkese açık listesine bakar; senin ya da bilgisayarınla ilgili hiçbir bilgi gönderilmez, ikisi de Ayarlar'dan kapatılabilir. Giphy araması anahtar gerektirmeden çalışır; Giphy'ye yalnızca kullandığında arama kelimen gider. Şarkı sözleri lrclib.net'ten gelir: şarkı adı, sanatçı ve süre yalnızca söz gösteren bir tema açıkken oraya gönderilir.
 
 ## İndirdiğin dosyayı doğrula
 

@@ -12,7 +12,7 @@ A fast, lightweight Windows app for LCD fan screens: live sensor themes, GIFs an
 
 - **Live themes:** CPU and GPU temperature, load, power and clock, memory, fan speed and time on the fan screen, up to 60 fps. 40+ built-in themes, including 3D and particle effects.
 - **GIFs and videos:** put your own file on the screen, or search Giphy. With several fans, one GIF is split across the screens and plays in sync; or give every fan its own GIF and let them play together or take turns.
-- **Music:** bars, ring or wave that follow the sound of your PC, plus the current song title, artist and cover art. Nothing is recorded or sent.
+- **Music:** bars, ring or wave that follow the sound of your PC, plus the current song title, artist, cover art and synced lyrics. Sound is never recorded.
 - **Screen mirroring:** show your PC screen on the fan display, zoomed, cropped or following the mouse.
 - **Theme editor:** text, values, rings, bars, charts, images and effects. Text can scroll, glow, glitch, type itself or circle the screen. Themes can be exported and shared.
 - **Screen memory:** set the clip the screen plays by itself at startup and while Ventra is closed.
@@ -49,7 +49,7 @@ Ventra shows the screen's firmware version and tells you when the manufacturer p
 
 ## Privacy
 
-Settings and themes stay in `%APPDATA%\Ventra`. Ventra checks this page for new versions and the manufacturer's public firmware list; nothing about you or your PC is sent, and both checks can be turned off in Settings. Giphy search works out of the box; Giphy receives only your search term, when you use it.
+Settings and themes stay in `%APPDATA%\Ventra`. Ventra checks this page for new versions and the manufacturer's public firmware list; nothing about you or your PC is sent, and both checks can be turned off in Settings. Giphy search works out of the box; Giphy receives only your search term, when you use it. Lyrics come from lrclib.net: the song title, artist and length are sent there only while a theme with lyrics is shown.
 
 ## Verify your download
 
